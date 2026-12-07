@@ -16,30 +16,7 @@ function loadTask() {
         if (data) {
             tasks = JSON.parse(data);
         } else {
-            tasks = [
-                {
-                    id: generateId(),
-                    title: "Design Homepage",
-                    desc: "Sketch layout",
-                    priority: "medium",
-                    status: "todo",
-                },
-                {
-                    id: generateId(),
-                    title: "Build navbar",
-                    desc: "Responsive navbar",
-                    priority: "high",
-                    status: "inprogress",
-                },
-                {
-                    id: generateId(),
-                    title: "Intro video",
-                    desc: "Record intro video for YT",
-                    priority: "low",
-                    status: "done",
-                },
-            ];
-            saveTasks();
+            tasks = [];
         }
     } catch {
         tasks = [];
